@@ -1,0 +1,2 @@
+80 static trace checks including both boundary signs
+40 filled-sea charge checks
